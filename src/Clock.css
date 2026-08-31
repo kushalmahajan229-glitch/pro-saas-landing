@@ -1,0 +1,14 @@
+/* Clock specific styles */
+.clock-container {
+  perspective: 1000px;
+}
+
+.digital-time {
+  font-family: 'Monaco', 'Menlo', monospace;
+  letter-spacing: 0.05em;
+}
+
+.time-zone-badge {
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
